@@ -6,7 +6,9 @@
 
 Converts colors from RGB to hex and from hex to RGB while you type or move a slider, and shows the color. Written in SwiftUI.
 
-<!-- shots -->
+| RGB and hex |
+| :---: |
+| <img src="docs/screenshots/converter.png" width="220" alt="RGB and hex"> |
 
 ## How the conversion works
 
